@@ -3,6 +3,10 @@
 A deep learning web application that recognizes handwritten digits (0–9) using a trained neural network model and provides predictions through an interactive Streamlit interface.
 
 ---
+<img width="1915" height="1024" alt="Screenshot 2026-02-20 122317" src="https://github.com/user-attachments/assets/b5bb0ab4-3de5-4b56-b01a-b7a89d758bfc" />
+<img width="1829" height="937" alt="Screenshot 2026-02-20 122551" src="https://github.com/user-attachments/assets/15e3df82-202e-489e-94f8-4f17b2d9395a" />
+
+
 
 ## 🚀 Project Overview
 
@@ -142,7 +146,7 @@ streamlit run app.py
 
 ## 🌍 Live Demo
 
-(After deployment, paste your Streamlit link here)
+https://digit-recognizer-app-hcyw8sxf3xzjzembght35w.streamlit.app/
 
 ---
 
